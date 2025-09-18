@@ -1,0 +1,1 @@
+Freework = exports["freework"]:GetSharedObject()
