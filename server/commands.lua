@@ -935,3 +935,56 @@ Freework.RegisterCommand("noclip", {"moderator", "admin"}, function(source, args
 end, false, {
     help = Translate('command_help_noclip')
 })
+
+Freework.RegisterCommand("weather", {"moderator", "admin"}, function(source, args)
+    local xPlayer <const> = Freework.GetPlayerFromId(source)
+    if type(xPlayer) ~= 'table' or not next(xPlayer) then return end
+
+    local weatherName <const> = string.lower(args.weather)
+    local weatherLabel <const> = Config.weathers[weatherName]
+    
+    if not weatherLabel then
+        xPlayer.sendNotification(Translate('invalid_weather'))
+        return
+    end
+
+    TriggerClientEvent('freework:setWeather', -1, weatherName)
+    xPlayer.sendNotification(Translate('admin_weather', weatherLabel))
+
+    if Config.logs.enabled then
+        Freework.SendDiscordMessage(Config.logs.webhookCommand, Translate('webhook_title_command'), Translate('webhook_message_weather', xPlayer.getName(), xPlayer.getIdentifier(), weatherLabel))
+    end
+end, false, {
+    help = Translate('command_help_weather'),
+    params = {
+        { name = "weather", help = Translate('command_help_param_name'), type = 'string' }
+    }
+})
+
+Freework.RegisterCommand("time", {"moderator", "admin"}, function(source, args)
+    local xPlayer <const> = Freework.GetPlayerFromId(source)
+    if type(xPlayer) ~= 'table' or not next(xPlayer) then return end
+
+    local hour <const> = args.hour
+    if math.type(hour) ~= 'integer' then
+        xPlayer.sendNotification(Translate('invalid_format'))
+        return
+    end
+    
+    if hour > 23 or hour < 0 then
+        xPlayer.sendNotification(Translate('invalid_time'))
+        return
+    end
+
+    TriggerClientEvent('freework:setTime', -1, hour)
+    xPlayer.sendNotification(Translate('admin_time', hour))
+
+    if Config.logs.enabled then
+        Freework.SendDiscordMessage(Config.logs.webhookCommand, Translate('webhook_title_command'), Translate('webhook_message_time', xPlayer.getName(), xPlayer.getIdentifier(), hour))
+    end
+end, false, {
+    help = Translate('command_help_time'),
+    params = {
+        { name = "hour", help = Translate('command_help_param_hour'), type = 'number' }
+    }
+})

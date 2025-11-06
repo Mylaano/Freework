@@ -3,6 +3,8 @@ locale['en'] = {
     ['invalid_weapon'] = "This weapon is invalid",
     ['invalid_format'] = "The format is invalid",
     ['invalid_group'] = "This group is invalid",
+    ['invalid_weather'] = "This weather is invalid",
+    ['invalid_time'] = "This time is invalid",
     ['player_has_weapon'] = "This player already has this weapon",
     ['player_has_not_weapon'] = "This player does not have this weapon",
     ['player_has_not_component'] = "This player does not have this weapon component",
@@ -54,6 +56,8 @@ locale['en'] = {
     ['console_tempban'] = "You temporarily banned %s (%d) for %d hour(s), reason: %s",
     ['admin_unban'] = "You unbanned the player with identifier %s",
     ['admin_baninfo'] = "Date: %s - Duration: %s - Reason: %s",
+    ['admin_weather'] = "You changed the weather for ~y~%s",
+    ['admin_time'] = "You changed the time on ~y~%d:00",
 
     -- Groups
     ['group_player'] = "Player",
@@ -64,6 +68,25 @@ locale['en'] = {
     ['vip_bronze'] = "Bronze",
     ['vip_silver'] = "Silver",
     ['vip_gold'] = "Gold",
+
+    -- Weathers
+    ['weather_clear'] = "Clear",
+    ['weather_extrasunny'] = "Extrasunny",
+    ['weather_clouds'] = "Clouds",
+    ['weather_overcast'] = "Overcast",
+    ['weather_rain'] = "Rain",
+    ['weather_clearing'] = "Clearing",
+    ['weather_thunder'] = "Thunder",
+    ['weather_smog'] = "Smog",
+    ['weather_foggy'] = "Foggy",
+    ['weather_xmas'] = "Christmas",
+    ['weather_snow'] = "Snow",
+    ['weather_snowlight'] = "Snow light",
+    ['weather_blizzard'] = "Blizzard",
+    ['weather_halloween'] = "Halloween",
+    ['weather_neutral'] = "Neutral",
+    ['weather_rain_halloween'] = "Halloween (Rain)",
+    ['weather_snow_halloween'] = "Halloween (Snow)",
 
     -- Normal tints
     ['black_tint'] = "Default / Black",
@@ -237,7 +260,7 @@ locale['en'] = {
     ['weapon_hazardcan'] = "Chemical Can",
     ['weapon_fertilizercan'] = "Fertilizer Can",
 
-    -- Weapon Components (single, deduplicated list)
+    -- Weapon Components
     ['component_default_clip'] = "Default Clip",
     ['component_extended_clip'] = "Extended Clip",
     ['component_drum_clip'] = "Drum Magazine",
@@ -296,6 +319,8 @@ locale['en'] = {
     ['command_help_unban'] = "Unban a player",
     ['command_help_baninfo'] = "Get info about a ban",
     ['command_help_noclip'] = "Toggle noclip",
+    ['command_help_weather'] = "Change the weather",
+    ['command_help_time'] = "Change time",
 
     -- Commands (params)
     ['command_help_param_player'] = "Player identifier",
@@ -313,6 +338,8 @@ locale['en'] = {
     ['command_help_param_z'] = "Coordinate Z",
     ['command_help_param_radius'] = "Radius",
     ['command_help_param_identifier'] = "Identifier",
+    ['command_help_param_name'] = "Name",
+    ['command_help_param_hour'] = "Hour",
 
     -- Webhooks
     ['webhook_title_command'] = "Command",
@@ -346,6 +373,8 @@ locale['en'] = {
     ['webhook_message_delcar'] = "%s (%s) deleted %d vehicle(s) within a radius of %.2f meter(s).",
     ['webhook_message_heal'] = "%s (%s) healed %s (%s).",
     ['webhook_message_noclip'] = "%s (%s) used noclip.",
+    ['webhook_message_weather'] = "%s (%s) changes the weather for %s.",
+    ['webhook_message_time'] = "%s (%s) changes the time to %d:00.",
     ['webhook_message_secure_event_invalid_token'] = "Access denied to the event \"%s\" by player ID %d because the token is invalid.",
     ['webhook_message_secure_event_unsecured'] = "Access denied to generate a token for player ID %d because the event \"%s\" is not secured.",
 

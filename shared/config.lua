@@ -50,6 +50,26 @@ Config.vips = {
     }
 }
 
+Config.weathers = {
+    ['clear'] = Translate('weather_clear'),
+    ['extrasunny'] = Translate('weather_extrasunny'),
+    ['clouds'] = Translate('weather_clouds'),
+    ['overcast'] = Translate('weather_overcast'),
+    ['rain'] = Translate('weather_rain'),
+    ['clearing'] = Translate('weather_clearing'),
+    ['thunder'] = Translate('weather_thunder'),
+    ['smog'] = Translate('weather_smog'),
+    ['foggy'] = Translate('weather_foggy'),
+    ['xmas'] = Translate('weather_xmas'),
+    ['snow'] = Translate('weather_snow'),
+    ['snowlight'] = Translate('weather_snowlight'),
+    ['blizzard'] = Translate('weather_blizzard'),
+    ['halloween'] = Translate('weather_halloween'),
+    ['neutral'] = Translate('weather_neutral'),
+    ['rain_halloween'] = Translate('weather_rain_halloween'),
+    ['snow_halloween'] = Translate('weather_snow_halloween'),
+}
+
 -- Discord
 Config.discord = {
     inviteLink = "https://discord.gg/freework",

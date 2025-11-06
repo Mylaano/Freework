@@ -186,3 +186,13 @@ RegisterNetEvent('freework:toggleNoclip')
 AddEventHandler('freework:toggleNoclip', function()
     Freework.ToggleNoclip(not Freework.IsPlayerNoclip())
 end)
+
+RegisterNetEvent('freework:setWeather')
+AddEventHandler('freework:setWeather', function(weatherName)
+    SetOverrideWeather(weatherName)
+end)
+
+RegisterNetEvent('freework:setTime')
+AddEventHandler('freework:setTime', function(hour)
+    NetworkOverrideClockTime(hour, 0, 0)
+end)

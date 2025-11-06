@@ -3,6 +3,8 @@ locale['fr'] = {
     ['invalid_weapon'] = "Cette arme est invalide",
     ['invalid_format'] = "~r~Le format est invalide",
     ['invalid_group'] = "Le groupe est invalide",
+    ['invalid_weather'] = "Cette météo est invalide",
+    ['invalid_time'] = "Ce temps est invalide",
     ['player_has_weapon'] = "Ce joueur possède déjà cette arme",
     ['player_has_not_weapon'] = "Ce joueur ne possède pas cette arme",
     ['player_has_not_component'] = "Ce joueur ne possède pas ce composant d'arme",
@@ -54,6 +56,8 @@ locale['fr'] = {
     ['console_tempban'] = "Vous avez banni temporairement %s (%d) pendant %d heure(s), raison: %s",
     ['admin_unban'] = "Vous avez débanni le joueur avec l'identifiant %s",
     ['admin_baninfo'] = "Date: %s - Durée: %s - Raison: %s",
+    ['admin_weather'] = "Vous avez changé la météo sur ~y~%s",
+    ['admin_time'] = "Vous avez changé l'heure sur ~y~%d:00",
 
     -- Groups
     ['group_player'] = "Joueur",
@@ -64,6 +68,25 @@ locale['fr'] = {
     ['vip_bronze'] = "Bronze",
     ['vip_silver'] = "Argent",
     ['vip_gold'] = "Or",
+
+    -- Weathers
+    ['weather_clear'] = "Clair",
+    ['weather_extrasunny'] = "Ensoleillé",
+    ['weather_clouds'] = "Nuageux",
+    ['weather_overcast'] = "Ciel couvert",
+    ['weather_rain'] = "Pluie",
+    ['weather_clearing'] = "Dégagé",
+    ['weather_thunder'] = "Tonnerre",
+    ['weather_smog'] = "Brouillard",
+    ['weather_foggy'] = "Brumeux",
+    ['weather_xmas'] = "Noël",
+    ['weather_snow'] = "Neige",
+    ['weather_snowlight'] = "Légère neige",
+    ['weather_blizzard'] = "Tempête de neige",
+    ['weather_halloween'] = "Halloween",
+    ['weather_neutral'] = "Neutre",
+    ['weather_rain_halloween'] = "Halloween (Pluie)",
+    ['weather_snow_halloween'] = "Halloween (Neige)",
 
     -- Normal tints
     ['black_tint'] = "Défaut / Noire",
@@ -131,6 +154,7 @@ locale['fr'] = {
     ['weapon_candycane'] = "Sucre d'orge",
     ['weapon_stunrod'] = "L'électrocuteur",
 
+    -- Pistols
     ['weapon_pistol'] = "Pistolet",
     ['weapon_pistol_mk2'] = "Pistolet Mk II",
     ['weapon_combatpistol'] = "Pistolet de combat",
@@ -153,6 +177,7 @@ locale['fr'] = {
     ['weapon_stungun_mp'] = "Pistolet paralysant",
     ['weapon_pistolxm3'] = "Pistolet WM 29",
 
+    -- SMG / Machine pistols
     ['weapon_microsmg'] = "Pistolet-mitrailleur",
     ['weapon_smg'] = "Mitraillette",
     ['weapon_smg_mk2'] = "Mitraillette Mk II",
@@ -163,6 +188,7 @@ locale['fr'] = {
     ['weapon_raycarbine'] = "Dézingator infernal",
     ['weapon_tecpistol'] = "Mitraillette tactique",
 
+    -- Shotguns
     ['weapon_pumpshotgun'] = "Fusil à pompe",
     ['weapon_pumpshotgun_mk2'] = "Fusil à pompe Mk II",
     ['weapon_sawnoffshotgun'] = "Fusil à canon scié",
@@ -173,6 +199,7 @@ locale['fr'] = {
     ['weapon_autoshotgun'] = "Fusil à pompe compact",
     ['weapon_combatshotgun'] = "Fusil à pompe de combat",
 
+    -- Rifles
     ['weapon_assaultrifle'] = "Fusil d'assaut",
     ['weapon_assaultrifle_mk2'] = "Fusil d'assaut Mk II",
     ['weapon_carbinerifle'] = "Carabine",
@@ -187,11 +214,13 @@ locale['fr'] = {
     ['weapon_heavyrifle'] = "Fusil lourd",
     ['weapon_tacticalrifle'] = "Carabine de service",
     
+    -- Machine guns
     ['weapon_mg'] = "Mitrailleuse",
     ['weapon_combatmg'] = "Mitrailleuse de combat",
     ['weapon_combatmg_mk2'] = "Mitrailleuse de combat Mk II",
     ['weapon_gusenberg'] = "Sulfateuse Gusenberg",
 
+    -- Snipers
     ['weapon_sniperrifle'] = "Fusil de précision",
     ['weapon_heavysniper'] = "Fusil de précision lourd",
     ['weapon_heavysniper_mk2'] = "Fusil de précision lourd Mk II",
@@ -200,6 +229,7 @@ locale['fr'] = {
     ['weapon_precisionrifle'] = "Fusil d'élite",
     ['weapon_musket'] = "Mousquet",
 
+    -- Heavy / Explosives
     ['weapon_rpg'] = "Lance-roquettes",
     ['weapon_grenadelauncher'] = "Lance-grenades",
     ['weapon_minigun'] = "Minigun",
@@ -211,6 +241,7 @@ locale['fr'] = {
     ['weapon_emplauncher'] = "Lanceur IEM compact",
     ['weapon_railgunxm3'] = "Fusil à impulsion",
 
+    -- Throwables / misc
     ['weapon_grenade'] = "Grenade",
     ['weapon_bzgas'] = "Gaz BZ",
     ['weapon_molotov'] = "Molotov",
@@ -228,16 +259,6 @@ locale['fr'] = {
     ['weapon_fireextinguisher'] = "Extincteur",
     ['weapon_hazardcan'] = "Bidon de produits chimiques",
     ['weapon_fertilizercan'] = "Bidon de fertilisant",
-
-    -- Weapons Components
-    ['component_default_clip'] = "Chargeur par défaut",
-    ['component_extended_clip'] = "Chargeur grande capacité",
-    ['component_drum_clip'] = "Chargeur à tambour",
-    ['component_gilded_gun_metal_finish'] = "Finition en métal doré",
-    ['component_flashlight'] = "Lampe torche",
-    ['component_grip'] = "Poignée",
-    ['component_suppressor'] = "Silencieux",
-    ['component_scope'] = "Lunette",
 
     -- Weapons Components
     ['component_default_clip'] = "Chargeur par défaut",
@@ -265,7 +286,6 @@ locale['fr'] = {
     ['component_default_handle'] = "Poignée par défaut",
     ['component_vip_variant'] = "Variante de gros bonnet",
     ['component_bodyguard_variant'] = "Variante de garde du corps",
-    ['component_scope'] = "Lunette",
     ['component_advanced_scope'] = "Lunette améliorée",
     ['component_festive_tint'] = "Teinte festive",
 
@@ -299,6 +319,8 @@ locale['fr'] = {
     ['command_help_unban'] = "Débannir un joueur",
     ['command_help_baninfo'] = "Obtenir des infos sur un bannissement",
     ['command_help_noclip'] = "Se mettre en noclip",
+    ['command_help_weather'] = "Changer la météo",
+    ['command_help_time'] = "Changer l'heure",
 
     -- Commands (params)
     ['command_help_param_player'] = "Identifiant du joueur",
@@ -316,6 +338,8 @@ locale['fr'] = {
     ['command_help_param_z'] = "Coordonnée Z",
     ['command_help_param_radius'] = "Rayon",
     ['command_help_param_identifier'] = "Identifiant",
+    ['command_help_param_name'] = "Nom",
+    ['command_help_param_hour'] = "Heure",
 
     -- Webhooks
     ['webhook_title_command'] = "Commande",
@@ -349,6 +373,8 @@ locale['fr'] = {
     ['webhook_message_delcar'] = "%s (%s) a supprimé %d véhicule(s) dans un rayon de %.2f mètre(s).",
     ['webhook_message_heal'] = "%s (%s) a soigné %s (%s).",
     ['webhook_message_noclip'] = "%s (%s) a utilisé le noclip.",
+    ['webhook_message_weather'] = "%s (%s) a modifié la météo sur %s.",
+    ['webhook_message_time'] = "%s (%s) a modifié l'heure à %d:00.",
     ['webhook_message_secure_event_invalid_token'] = "Accès refusé à l'évènement \"%s\" par le joueur ID %d car le token est invalide.",
     ['webhook_message_secure_event_unsecured'] = "Accès refusé pour la génération d'un token pour le joueur ID %d car l'évènement \"%s\" n'est pas sécurisé.",
 

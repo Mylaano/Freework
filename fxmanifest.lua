@@ -4,7 +4,7 @@ lua54 'yes'
 
 author 'Mylano <mylano354@gmail.com>'
 description 'Freework - A framework designed for freeroam servers'
-version '1.0.0'
+version '1.0.1'
 
 client_scripts {
     'client/modules/*.lua',
